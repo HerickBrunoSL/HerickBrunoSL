@@ -1,8 +1,8 @@
 # Olá, eu sou Herick Bruno 👋
 
-🎓 Estudante de Ciência da Computação  
-💻 Desenvolvedor de sistemas e profissional de Suporte de TI  
-📍 Manaus, Amazonas, Brasil  
+ Estudante de Ciência da Computação  
+ Desenvolvedor de sistemas e profissional de Suporte de TI  
+ Manaus, Amazonas, Brasil  
 
 Atuo no desenvolvimento de soluções voltadas à gestão institucional, automação de processos, controle de materiais, equipamentos, ambientes e informações.
 
@@ -10,9 +10,9 @@ Tenho interesse principalmente em **Desenvolvimento Backend, Banco de Dados, An�
 
 ---
 
-## 🚀 Projeto em destaque
+##  Projeto em destaque
 
-### SIMEI — Sistema Integrado de Materiais, Equipamentos e Informações
+###  Sistema De Monitoramento Educacional Interno - IBC
 
 Sistema desenvolvido para auxiliar a gestão de materiais, equipamentos, patrimônio, solicitações, ambientes, ensalamento e demais processos institucionais.
 
@@ -29,7 +29,7 @@ O projeto está sendo preparado para operar em múltiplas unidades, com controle
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 ### Desenvolvimento
 
