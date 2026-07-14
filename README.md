@@ -86,5 +86,5 @@ O projeto está sendo preparado para operar em múltiplas unidades, com controle
 
 ##  Contato
 
-- LinkedIn: [](https://www.linkedin.com/in/herick-leal-339838270)
+- LinkedIn: https://www.linkedin.com/in/herick-leal-339838270
 - E-mail profissional: herick.souzaleal@gmail.com
